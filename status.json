@@ -1,7 +1,7 @@
 {
-  "next_day": 300,
-  "last_processed": "Loopring Protocol 2026: zkRollup DEX and Wallet",
-  "last_published": "2026-12-29T04:55:18.960548",
+  "next_day": 301,
+  "last_processed": "Metis 2026: Optimistic Rollup with DAC",
+  "last_published": "2026-12-30T03:43:27.260774",
   "last_image_source": "ZIP",
   "used_images": [
     "unsplash_-6CiqXsgGaM_None.webp",
@@ -302,6 +302,7 @@
     "unsplash_IlUq1ruyv0Q_None.webp",
     "unsplash_Im7lZjxeLhg_None.webp",
     "unsplash_Io2gdw60IdU_None.webp",
-    "unsplash_IrRbSND5EUc_None.webp"
+    "unsplash_IrRbSND5EUc_None.webp",
+    "unsplash_IxXMnE7PjAQ_None.webp"
   ]
 }
